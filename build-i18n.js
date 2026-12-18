@@ -797,12 +797,14 @@ function generateSitemap() {
     }
   }
 
-  // media.html exists only in English (no locale versions)
-  xml += '  <url>\n';
-  xml += `    <loc>${SITE_URL}/media.html</loc>\n`;
-  xml += `    <xhtml:link rel="alternate" hreflang="en" href="${SITE_URL}/media.html"/>\n`;
-  xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_URL}/media.html"/>\n`;
-  xml += '  </url>\n';
+  // These pages exist only in English (no locale versions)
+  for (const page of ['media.html', 'statement.html']) {
+    xml += '  <url>\n';
+    xml += `    <loc>${SITE_URL}/${page}</loc>\n`;
+    xml += `    <xhtml:link rel="alternate" hreflang="en" href="${SITE_URL}/${page}"/>\n`;
+    xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_URL}/${page}"/>\n`;
+    xml += '  </url>\n';
+  }
 
   xml += '</urlset>\n';
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml, 'utf8');

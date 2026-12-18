@@ -846,4 +846,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/media.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://syrianmosaicfoundation.org/media.html"/>
   </url>
+  <url>
+    <loc>https://syrianmosaicfoundation.org/statement.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/statement.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrianmosaicfoundation.org/statement.html"/>
+  </url>
 </urlset>
