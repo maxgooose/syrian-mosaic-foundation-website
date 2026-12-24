@@ -1,0 +1,9 @@
+# GitHub Pages (Jekyll) settings.
+# Keep the build tooling out of the published site. The pages themselves are plain HTML.
+exclude:
+  - README.md
+  - build-i18n.js
+  - server.js
+  - package.json
+  - package-lock.json
+  - node_modules
