@@ -3,6 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://syrianmosaicfoundation.org/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/"/>
@@ -13,6 +14,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/ar/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/"/>
@@ -23,6 +25,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/he/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/"/>
@@ -33,6 +36,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/es/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/"/>
@@ -43,6 +47,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/it/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/"/>
@@ -53,6 +58,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/nl/</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/"/>
@@ -62,67 +68,8 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://syrianmosaicfoundation.org/"/>
   </url>
   <url>
-    <loc>https://syrianmosaicfoundation.org/booking-form.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://syrianmosaicfoundation.org/es/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://syrianmosaicfoundation.org/it/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://syrianmosaicfoundation.org/nl/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrianmosaicfoundation.org/booking-form.html"/>
-  </url>
-  <url>
-    <loc>https://syrianmosaicfoundation.org/ar/booking-form.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://syrianmosaicfoundation.org/es/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://syrianmosaicfoundation.org/it/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://syrianmosaicfoundation.org/nl/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrianmosaicfoundation.org/booking-form.html"/>
-  </url>
-  <url>
-    <loc>https://syrianmosaicfoundation.org/he/booking-form.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://syrianmosaicfoundation.org/es/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://syrianmosaicfoundation.org/it/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://syrianmosaicfoundation.org/nl/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrianmosaicfoundation.org/booking-form.html"/>
-  </url>
-  <url>
-    <loc>https://syrianmosaicfoundation.org/es/booking-form.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://syrianmosaicfoundation.org/es/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://syrianmosaicfoundation.org/it/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://syrianmosaicfoundation.org/nl/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrianmosaicfoundation.org/booking-form.html"/>
-  </url>
-  <url>
-    <loc>https://syrianmosaicfoundation.org/it/booking-form.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://syrianmosaicfoundation.org/es/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://syrianmosaicfoundation.org/it/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://syrianmosaicfoundation.org/nl/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrianmosaicfoundation.org/booking-form.html"/>
-  </url>
-  <url>
-    <loc>https://syrianmosaicfoundation.org/nl/booking-form.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://syrianmosaicfoundation.org/es/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://syrianmosaicfoundation.org/it/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://syrianmosaicfoundation.org/nl/booking-form.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrianmosaicfoundation.org/booking-form.html"/>
-  </url>
-  <url>
     <loc>https://syrianmosaicfoundation.org/volunteer.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/volunteer.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/volunteer.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/volunteer.html"/>
@@ -133,6 +80,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/ar/volunteer.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/volunteer.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/volunteer.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/volunteer.html"/>
@@ -143,6 +91,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/he/volunteer.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/volunteer.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/volunteer.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/volunteer.html"/>
@@ -153,6 +102,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/es/volunteer.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/volunteer.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/volunteer.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/volunteer.html"/>
@@ -163,6 +113,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/it/volunteer.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/volunteer.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/volunteer.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/volunteer.html"/>
@@ -173,6 +124,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/nl/volunteer.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/volunteer.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/volunteer.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/volunteer.html"/>
@@ -183,6 +135,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/trip-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/trip-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/trip-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/trip-registration.html"/>
@@ -193,6 +146,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/ar/trip-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/trip-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/trip-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/trip-registration.html"/>
@@ -203,6 +157,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/he/trip-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/trip-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/trip-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/trip-registration.html"/>
@@ -213,6 +168,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/es/trip-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/trip-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/trip-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/trip-registration.html"/>
@@ -223,6 +179,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/it/trip-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/trip-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/trip-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/trip-registration.html"/>
@@ -233,6 +190,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/nl/trip-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/trip-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/trip-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/trip-registration.html"/>
@@ -243,6 +201,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/tourist-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/tourist-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/tourist-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/tourist-registration.html"/>
@@ -253,6 +212,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/ar/tourist-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/tourist-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/tourist-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/tourist-registration.html"/>
@@ -263,6 +223,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/he/tourist-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/tourist-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/tourist-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/tourist-registration.html"/>
@@ -273,6 +234,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/es/tourist-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/tourist-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/tourist-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/tourist-registration.html"/>
@@ -283,6 +245,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/it/tourist-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/tourist-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/tourist-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/tourist-registration.html"/>
@@ -293,6 +256,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/nl/tourist-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/tourist-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/tourist-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/tourist-registration.html"/>
@@ -303,6 +267,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/delegation-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/delegation-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/delegation-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/delegation-registration.html"/>
@@ -313,6 +278,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/ar/delegation-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/delegation-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/delegation-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/delegation-registration.html"/>
@@ -323,6 +289,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/he/delegation-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/delegation-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/delegation-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/delegation-registration.html"/>
@@ -333,6 +300,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/es/delegation-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/delegation-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/delegation-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/delegation-registration.html"/>
@@ -343,6 +311,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/it/delegation-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/delegation-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/delegation-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/delegation-registration.html"/>
@@ -353,6 +322,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/nl/delegation-registration.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/delegation-registration.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/delegation-registration.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/delegation-registration.html"/>
@@ -363,6 +333,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/team.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/team.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/team.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/team.html"/>
@@ -373,6 +344,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/ar/team.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/team.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/team.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/team.html"/>
@@ -383,6 +355,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/he/team.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/team.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/team.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/team.html"/>
@@ -393,6 +366,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/es/team.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/team.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/team.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/team.html"/>
@@ -403,6 +377,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/it/team.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/team.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/team.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/team.html"/>
@@ -413,6 +388,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/nl/team.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/team.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/team.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/team.html"/>
@@ -423,6 +399,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/impact.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/impact.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/impact.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/impact.html"/>
@@ -433,6 +410,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/ar/impact.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/impact.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/impact.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/impact.html"/>
@@ -443,6 +421,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/he/impact.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/impact.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/impact.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/impact.html"/>
@@ -453,6 +432,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/es/impact.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/impact.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/impact.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/impact.html"/>
@@ -463,6 +443,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/it/impact.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/impact.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/impact.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/impact.html"/>
@@ -473,6 +454,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/nl/impact.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/impact.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/impact.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/impact.html"/>
@@ -483,6 +465,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/artifact-recovery.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/artifact-recovery.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/artifact-recovery.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/artifact-recovery.html"/>
@@ -493,6 +476,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/ar/artifact-recovery.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/artifact-recovery.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/artifact-recovery.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/artifact-recovery.html"/>
@@ -503,6 +487,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/he/artifact-recovery.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/artifact-recovery.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/artifact-recovery.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/artifact-recovery.html"/>
@@ -513,6 +498,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/es/artifact-recovery.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/artifact-recovery.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/artifact-recovery.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/artifact-recovery.html"/>
@@ -523,6 +509,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/it/artifact-recovery.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/artifact-recovery.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/artifact-recovery.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/artifact-recovery.html"/>
@@ -533,6 +520,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/nl/artifact-recovery.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/artifact-recovery.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/artifact-recovery.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/artifact-recovery.html"/>
@@ -543,6 +531,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/news.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/news.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/news.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/news.html"/>
@@ -553,6 +542,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/ar/news.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/news.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/news.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/news.html"/>
@@ -563,6 +553,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/he/news.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/news.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/news.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/news.html"/>
@@ -573,6 +564,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/es/news.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/news.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/news.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/news.html"/>
@@ -583,6 +575,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/it/news.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/news.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/news.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/news.html"/>
@@ -593,6 +586,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/nl/news.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/news.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/news.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/news.html"/>
@@ -603,6 +597,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/partner-with-us.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/partner-with-us.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/partner-with-us.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/partner-with-us.html"/>
@@ -613,6 +608,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/ar/partner-with-us.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/partner-with-us.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/partner-with-us.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/partner-with-us.html"/>
@@ -623,6 +619,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/he/partner-with-us.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/partner-with-us.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/partner-with-us.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/partner-with-us.html"/>
@@ -633,6 +630,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/es/partner-with-us.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/partner-with-us.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/partner-with-us.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/partner-with-us.html"/>
@@ -643,6 +641,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/it/partner-with-us.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/partner-with-us.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/partner-with-us.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/partner-with-us.html"/>
@@ -653,6 +652,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/nl/partner-with-us.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/partner-with-us.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/partner-with-us.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/partner-with-us.html"/>
@@ -663,6 +663,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/vendors.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/vendors.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/vendors.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/vendors.html"/>
@@ -673,6 +674,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/ar/vendors.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/vendors.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/vendors.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/vendors.html"/>
@@ -683,6 +685,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/he/vendors.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/vendors.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/vendors.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/vendors.html"/>
@@ -693,6 +696,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/es/vendors.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/vendors.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/vendors.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/vendors.html"/>
@@ -703,6 +707,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/it/vendors.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/vendors.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/vendors.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/vendors.html"/>
@@ -713,6 +718,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/nl/vendors.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/vendors.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/vendors.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/vendors.html"/>
@@ -723,6 +729,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/partners-support.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/partners-support.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/partners-support.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/partners-support.html"/>
@@ -733,6 +740,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/ar/partners-support.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/partners-support.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/partners-support.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/partners-support.html"/>
@@ -743,6 +751,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/he/partners-support.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/partners-support.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/partners-support.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/partners-support.html"/>
@@ -753,6 +762,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/es/partners-support.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/partners-support.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/partners-support.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/partners-support.html"/>
@@ -763,6 +773,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/it/partners-support.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/partners-support.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/partners-support.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/partners-support.html"/>
@@ -773,6 +784,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/nl/partners-support.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/partners-support.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/partners-support.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/partners-support.html"/>
@@ -783,6 +795,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/recognition.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/recognition.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/recognition.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/recognition.html"/>
@@ -793,6 +806,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/ar/recognition.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/recognition.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/recognition.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/recognition.html"/>
@@ -803,6 +817,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/he/recognition.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/recognition.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/recognition.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/recognition.html"/>
@@ -813,6 +828,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/es/recognition.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/recognition.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/recognition.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/recognition.html"/>
@@ -823,6 +839,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/it/recognition.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/recognition.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/recognition.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/recognition.html"/>
@@ -833,6 +850,7 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/nl/recognition.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/recognition.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/recognition.html"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://syrianmosaicfoundation.org/he/recognition.html"/>
@@ -843,12 +861,22 @@
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/media.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/media.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://syrianmosaicfoundation.org/media.html"/>
   </url>
   <url>
     <loc>https://syrianmosaicfoundation.org/statement.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/statement.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/statement.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syrianmosaicfoundation.org/statement.html"/>
+  </url>
+  <url>
+    <loc>https://syrianmosaicfoundation.org/ar/statement.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://syrianmosaicfoundation.org/statement.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://syrianmosaicfoundation.org/ar/statement.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://syrianmosaicfoundation.org/statement.html"/>
   </url>
 </urlset>

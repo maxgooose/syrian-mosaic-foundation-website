@@ -24,4 +24,5 @@ All images below are sourced from **Wikimedia Commons** under Creative Commons l
 ## License Notes
 - All images are used in compliance with their respective Creative Commons licenses
 - Attribution is maintained in this file per CC license requirements
+- Resized copies of some of these images are served from `assets/images/web/` under the same filenames; sources and licenses are unchanged
 - For any questions about image usage, refer to the Wikimedia Commons source pages linked above

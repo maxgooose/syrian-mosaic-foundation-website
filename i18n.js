@@ -148,7 +148,8 @@
    * Set up the language selector click handlers
    */
   function initSelector() {
-    var links = document.querySelectorAll('.lang-selector__options a[data-lang]');
+    // .treg-lang__options is the Trips page's own selector (it has no generic one)
+    var links = document.querySelectorAll('.lang-selector__options a[data-lang], .treg-lang__options a[data-lang]');
     for (var i = 0; i < links.length; i++) {
       links[i].addEventListener('click', function (e) {
         var lang = this.getAttribute('data-lang');

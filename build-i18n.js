@@ -52,6 +52,9 @@ function pageUrl(lang, pageName) {
 // Internal pages whose href we rewrite in nav/footer links
 const INTERNAL_PAGES = new Set(PAGES.map(p => p));
 
+// Pages that exist in one locale outside this build (built by hand), e.g. the Arabic statement
+const LOCALE_ONLY_PAGES = { ar: new Set(['statement.html']) };
+
 // ── Load translations ──────────────────────────────────────────────────────────
 const common = JSON.parse(fs.readFileSync(path.join(ROOT, 'locales', 'common.json'), 'utf8'));
 
@@ -65,6 +68,21 @@ for (const page of PAGES) {
 }
 
 // ── Helpers ────────────────────────────────────────────────────────────────────
+
+/**
+ * The injectors below remove and re-add tags in <head> on every run, and each run used to
+ * leave a blank line behind (about 13 per page per build). Collapse runs of blank lines in
+ * <head> to one, outside <style> and <script> blocks, so repeated builds stop growing the files.
+ */
+function tidyHead(html) {
+  const end = html.indexOf('</head>');
+  if (end === -1) return html;
+  const parts = html.slice(0, end).split(/(<(?:style|script)\b[\s\S]*?<\/(?:style|script)>)/i);
+  for (let i = 0; i < parts.length; i += 2) {
+    parts[i] = parts[i].replace(/(\r?\n)(?:[ \t]*\r?\n){2,}/g, '$1$1');
+  }
+  return parts.join('') + html.slice(end);
+}
 
 /** Build the language selector HTML snippet */
 function buildLanguageSelector(currentLang, currentPage) {
@@ -88,6 +106,18 @@ function buildLanguageSelector(currentLang, currentPage) {
 </div>`;
 }
 
+/** Language links only (for pages that carry their own selector markup) */
+function buildLanguageOptions(currentLang, currentPage) {
+  const t = common[currentLang] || common['en'];
+  let options = '';
+  for (const lang of ALL_LANGS) {
+    const href = lang === 'en' ? `/${currentPage}` : `/${lang}/${currentPage}`;
+    const selected = lang === currentLang ? ' class="lang-active"' : '';
+    options += `<a href="${href}"${selected} data-lang="${lang}">${t.languageSelector[lang]}</a>`;
+  }
+  return { label: t.languageSelector.label, options };
+}
+
 /** Build hreflang link tags for a given page */
 function buildHreflangTags(pageName) {
   let tags = '';
@@ -106,19 +136,29 @@ function rewriteLinks($, locale) {
     const href = $(this).attr('href');
     if (!href) return;
     // Skip external links, anchors, mailto, tel, javascript
-    if (href.startsWith('http') || href.startsWith('#') || href.startsWith('mailto:') ||
+    if (href.startsWith('http') || href.startsWith('//') || href.startsWith('#') || href.startsWith('mailto:') ||
         href.startsWith('tel:') || href.startsWith('javascript:')) return;
     // Skip asset links (images, css, js)
     if (href.startsWith('assets/') || href.startsWith('styles.css') || href.endsWith('.js') ||
         href.endsWith('.css') || href.endsWith('.json')) return;
     if (locale === 'en') return; // English stays at root
+    // Language-switch links name their own language and already point at the right page
+    if ($(this).attr('data-lang')) return;
     // Split off any #fragment/?query so the page name matches cleanly
     const m = href.match(/^([^#?]+)([#?].*)?$/);
-    const base = m ? m[1] : href;
+    const rawBase = m ? m[1] : href;
     const suffix = (m && m[2]) || '';
-    if (!base.endsWith('.html')) return;
+    if (!rawBase.endsWith('.html')) return;
+    // "/volunteer.html" and "volunteer.html" are the same page. Without this a leading
+    // slash came out as "//volunteer.html", which browsers read as another website.
+    const base = rawBase.replace(/^\/+/, '');
+    // Already points into a locale folder (e.g. /ar/news.html) — keep it as written
+    if (LOCALES.includes(base.split('/')[0])) return;
     if (INTERNAL_PAGES.has(base)) {
       // Localized page — prepend locale
+      $(this).attr('href', `/${locale}/${base}${suffix}`);
+    } else if (LOCALE_ONLY_PAGES[locale] && LOCALE_ONLY_PAGES[locale].has(base)) {
+      // Translated by hand for this locale only
       $(this).attr('href', `/${locale}/${base}${suffix}`);
     } else {
       // Page exists only at the root (e.g. media.html) — point at the root copy
@@ -595,7 +635,19 @@ function injectLanguageSelector($, lang, pageName) {
   // Remove any existing language selector to prevent duplication
   $('.lang-selector').remove();
 
-  const selectorHtml = buildLanguageSelector(lang, pageName);
+  // Pages with their own selector in the footer (trip-registration.html): refresh that one
+  // (right links, right active language) and add no second selector above the footer.
+  const own = $('.treg-lang');
+  if (own.length) {
+    const built = buildLanguageOptions(lang, pageName);
+    own.attr('aria-label', built.label);
+    own.find('.treg-lang__label').text(`${built.label}:`);
+    own.find('.treg-lang__options').html(built.options);
+    return;
+  }
+
+  // trim(): the snippet starts with a newline, which added one blank line to every page on every build
+  const selectorHtml = buildLanguageSelector(lang, pageName).trim();
 
   // Try standard footer first
   const footer = $('footer.travels-footer');
@@ -688,7 +740,7 @@ function injectI18nScript($, locale) {
   // Remove any existing i18n script references
   $('script[src*="i18n.js"]').remove();
 
-  const scriptPath = locale === 'en' ? 'i18n.js' : '../i18n.js';
+  const scriptPath = (locale === 'en' ? 'i18n.js' : '../i18n.js') + '?v=20261224';
   $('head').append(`<script src="${scriptPath}"></script>\n`);
 }
 
@@ -724,7 +776,7 @@ function build() {
       injectOgMeta($, 'en', pageName);
       injectLanguageSelector($, 'en', pageName);
       injectI18nScript($, 'en');
-      const output = $.html();
+      const output = tidyHead($.html());
       fs.writeFileSync(sourcePath, output, 'utf8');
       console.log(`  ✓ Patched EN: ${pageName}`);
     }
@@ -763,7 +815,7 @@ function build() {
 
       // Write output
       const outPath = path.join(ROOT, locale, pageName);
-      fs.writeFileSync(outPath, $.html(), 'utf8');
+      fs.writeFileSync(outPath, tidyHead($.html()), 'utf8');
       console.log(`  ✓ Built ${locale}/${pageName}`);
     }
   }
@@ -778,15 +830,36 @@ function build() {
   console.log(`  ${PAGES.length} pages × ${ALL_LANGS.length} languages = ${PAGES.length * ALL_LANGS.length} total files`);
 }
 
+/** Date a page last changed: today if it has uncommitted changes, else its last commit date */
+function lastModified(file) {
+  try {
+    const { execSync } = require('child_process');
+    const run = (cmd) => execSync(cmd, { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim();
+    if (run(`git status --porcelain -- "${file}"`)) {
+      const d = new Date(); // local date, not UTC
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    }
+    return run(`git log -1 --format=%cs -- "${file}"`) || null;
+  } catch (e) {
+    return null;
+  }
+}
+
+// Leftover pages nothing links to: still built, kept out of the sitemap
+const SITEMAP_SKIP = new Set(['booking-form.html']);
+
 function generateSitemap() {
   let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
   xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n';
   xml += '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n';
 
   for (const page of PAGES) {
+    if (SITEMAP_SKIP.has(page)) continue;
+    const mod = lastModified(page);
     for (const lang of ALL_LANGS) {
       xml += '  <url>\n';
       xml += `    <loc>${pageUrl(lang, page)}</loc>\n`;
+      if (mod) xml += `    <lastmod>${mod}</lastmod>\n`;
 
       // Add xhtml:link alternates
       for (const altLang of ALL_LANGS) {
@@ -797,13 +870,21 @@ function generateSitemap() {
     }
   }
 
-  // These pages exist only in English (no locale versions)
-  for (const page of ['media.html', 'statement.html']) {
-    xml += '  <url>\n';
-    xml += `    <loc>${SITE_URL}/${page}</loc>\n`;
-    xml += `    <xhtml:link rel="alternate" hreflang="en" href="${SITE_URL}/${page}"/>\n`;
-    xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_URL}/${page}"/>\n`;
-    xml += '  </url>\n';
+  // These pages sit outside the locale build: English only, or English plus hand-built locales
+  for (const [page, extraLocales] of [['media.html', []], ['statement.html', ['ar']]]) {
+    const urls = [['en', `${SITE_URL}/${page}`, page]]
+      .concat(extraLocales.map(l => [l, `${SITE_URL}/${l}/${page}`, `${l}/${page}`]));
+    for (const [, loc, file] of urls) {
+      const mod = lastModified(file);
+      xml += '  <url>\n';
+      xml += `    <loc>${loc}</loc>\n`;
+      if (mod) xml += `    <lastmod>${mod}</lastmod>\n`;
+      for (const [altLang, altLoc] of urls) {
+        xml += `    <xhtml:link rel="alternate" hreflang="${altLang}" href="${altLoc}"/>\n`;
+      }
+      xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_URL}/${page}"/>\n`;
+      xml += '  </url>\n';
+    }
   }
 
   xml += '</urlset>\n';
