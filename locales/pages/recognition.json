@@ -26,7 +26,8 @@
     "s023": "Your Reflection",
     "s024": "e.g. June 2026 delegation",
     "s025": "For follow-up (optional)",
-    "s026": "A few sentences about your experience"
+    "s026": "A few sentences about your experience",
+    "formError": "We could not send your form. Please try again. If it still fails, write to info@syrianmosaicfoundation.org or WhatsApp +963 993 858 064."
   },
   "ar": {
     "s000": "الرئيسية",
@@ -55,7 +56,8 @@
     "s023": "انطباعك",
     "s024": "مثال: وفد حزيران 2026",
     "s025": "للمتابعة (اختياري)",
-    "s026": "بضع جمل عن تجربتك"
+    "s026": "بضع جمل عن تجربتك",
+    "formError": "تعذّر إرسال النموذج. يرجى المحاولة مرة أخرى. إذا استمرت المشكلة، راسلنا على info@syrianmosaicfoundation.org أو عبر واتساب ⁦+963 993 858 064⁩."
   },
   "he": {
     "s000": "דף הבית",
@@ -84,7 +86,8 @@
     "s023": "הרשמים שלכם",
     "s024": "לדוגמה: משלחת יוני 2026",
     "s025": "למעקב (לא חובה)",
-    "s026": "כמה משפטים על החוויה שלכם"
+    "s026": "כמה משפטים על החוויה שלכם",
+    "formError": "לא הצלחנו לשלוח את הטופס. נסו שוב. אם הבעיה נמשכת, כתבו לנו אל info@syrianmosaicfoundation.org או בוואטסאפ ⁦+963 993 858 064⁩."
   },
   "es": {
     "s000": "Inicio",
@@ -113,7 +116,8 @@
     "s023": "Tu Reflexión",
     "s024": "Ej.: delegación de junio de 2026",
     "s025": "Para seguimiento (opcional)",
-    "s026": "Unas pocas frases sobre tu experiencia"
+    "s026": "Unas pocas frases sobre tu experiencia",
+    "formError": "No pudimos enviar tu formulario. Inténtalo de nuevo. Si sigue fallando, escríbenos a info@syrianmosaicfoundation.org o por WhatsApp al +963 993 858 064."
   },
   "it": {
     "s000": "Home",
@@ -142,7 +146,8 @@
     "s023": "La Tua Riflessione",
     "s024": "Es.: delegazione di giugno 2026",
     "s025": "Per ricontattarti (facoltativo)",
-    "s026": "Qualche frase sulla tua esperienza"
+    "s026": "Qualche frase sulla tua esperienza",
+    "formError": "Non siamo riusciti a inviare il modulo. Riprova. Se il problema continua, scrivici a info@syrianmosaicfoundation.org o su WhatsApp al +963 993 858 064."
   },
   "nl": {
     "s000": "Home",
@@ -171,6 +176,7 @@
     "s023": "Jouw Reflectie",
     "s024": "Bijv. delegatie juni 2026",
     "s025": "Voor opvolging (optioneel)",
-    "s026": "Een paar zinnen over je ervaring"
+    "s026": "Een paar zinnen over je ervaring",
+    "formError": "We konden je formulier niet verzenden. Probeer het opnieuw. Lukt het nog steeds niet, schrijf dan naar info@syrianmosaicfoundation.org of via WhatsApp naar +963 993 858 064."
   }
 }

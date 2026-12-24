@@ -35,6 +35,7 @@ const PAGES = [
   'vendors.html',
   'partners-support.html',
   'recognition.html',
+  'thank-you.html',
 ];
 
 const SITE_URL = 'https://syrianmosaicfoundation.org';
@@ -740,7 +741,7 @@ function injectI18nScript($, locale) {
   // Remove any existing i18n script references
   $('script[src*="i18n.js"]').remove();
 
-  const scriptPath = (locale === 'en' ? 'i18n.js' : '../i18n.js') + '?v=20261224';
+  const scriptPath = (locale === 'en' ? 'i18n.js' : '../i18n.js') + '?v=20261224b';
   $('head').append(`<script src="${scriptPath}"></script>\n`);
 }
 
@@ -846,7 +847,7 @@ function lastModified(file) {
 }
 
 // Leftover pages nothing links to: still built, kept out of the sitemap
-const SITEMAP_SKIP = new Set(['booking-form.html']);
+const SITEMAP_SKIP = new Set(['booking-form.html', 'thank-you.html']);
 
 function generateSitemap() {
   let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';

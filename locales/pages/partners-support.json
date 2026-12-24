@@ -25,7 +25,8 @@
     "s022": "Applicant / Organization Name",
     "s023": "Description of the Proposal",
     "s024": "What support is being requested?",
-    "s025": "Relevant Background"
+    "s025": "Relevant Background",
+    "formError": "We could not send your form. Please try again. If it still fails, write to info@syrianmosaicfoundation.org or WhatsApp +963 993 858 064."
   },
   "ar": {
     "s000": "الرئيسية",
@@ -53,7 +54,8 @@
     "s022": "اسم مقدم الطلب / المنظمة",
     "s023": "وصف المقترح",
     "s024": "ما الدعم المطلوب؟",
-    "s025": "الخلفية ذات الصلة"
+    "s025": "الخلفية ذات الصلة",
+    "formError": "تعذّر إرسال النموذج. يرجى المحاولة مرة أخرى. إذا استمرت المشكلة، راسلنا على info@syrianmosaicfoundation.org أو عبر واتساب ⁦+963 993 858 064⁩."
   },
   "he": {
     "s000": "דף הבית",
@@ -81,7 +83,8 @@
     "s022": "שם המבקש / הארגון",
     "s023": "תיאור ההצעה",
     "s024": "איזו תמיכה מתבקשת?",
-    "s025": "רקע רלוונטי"
+    "s025": "רקע רלוונטי",
+    "formError": "לא הצלחנו לשלוח את הטופס. נסו שוב. אם הבעיה נמשכת, כתבו לנו אל info@syrianmosaicfoundation.org או בוואטסאפ ⁦+963 993 858 064⁩."
   },
   "es": {
     "s000": "Inicio",
@@ -109,7 +112,8 @@
     "s022": "Nombre del Solicitante / Organización",
     "s023": "Descripción de la Propuesta",
     "s024": "¿Qué apoyo se solicita?",
-    "s025": "Antecedentes Relevantes"
+    "s025": "Antecedentes Relevantes",
+    "formError": "No pudimos enviar tu formulario. Inténtalo de nuevo. Si sigue fallando, escríbenos a info@syrianmosaicfoundation.org o por WhatsApp al +963 993 858 064."
   },
   "it": {
     "s000": "Home",
@@ -137,7 +141,8 @@
     "s022": "Nome del Richiedente / Organizzazione",
     "s023": "Descrizione della Proposta",
     "s024": "Quale supporto viene richiesto?",
-    "s025": "Background Rilevante"
+    "s025": "Background Rilevante",
+    "formError": "Non siamo riusciti a inviare il modulo. Riprova. Se il problema continua, scrivici a info@syrianmosaicfoundation.org o su WhatsApp al +963 993 858 064."
   },
   "nl": {
     "s000": "Home",
@@ -165,6 +170,7 @@
     "s022": "Naam Aanvrager / Organisatie",
     "s023": "Beschrijving van het Voorstel",
     "s024": "Welke ondersteuning wordt gevraagd?",
-    "s025": "Relevante Achtergrond"
+    "s025": "Relevante Achtergrond",
+    "formError": "We konden je formulier niet verzenden. Probeer het opnieuw. Lukt het nog steeds niet, schrijf dan naar info@syrianmosaicfoundation.org of via WhatsApp naar +963 993 858 064."
   }
 }

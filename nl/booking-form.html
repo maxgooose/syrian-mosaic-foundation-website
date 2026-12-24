@@ -158,7 +158,7 @@ html.lenis {
   <link rel="canonical" href="https://syrianmosaicfoundation.org/nl/booking-form.html">
   <meta property="og:url" content="https://syrianmosaicfoundation.org/nl/booking-form.html">
   <meta property="og:locale" content="nl_NL">
-<script src="../i18n.js?v=20261224"></script>
+<script src="../i18n.js?v=20261224b"></script>
 </head>
 <body>
   <div class="page_wrap">
@@ -193,6 +193,7 @@ html.lenis {
             <div class="bf-card">
               <div bind="0e45db87-b680-fa7d-b99f-04ab20f2397e" data-form="multistep" class="form_main_wrap w-form">
                 <form id="wf-form-Booking-Form" name="wf-form-Booking-Form" data-name="Booking Form" action="https://formspree.io/f/mvzozenq" method="POST" class="form_main_layout">
+                    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
                   <!-- Step 1: About You -->
                   <div data-form="step" class="form-step">
                     <div data-form="multistep" class="form_rt is-insideform w-richtext">
@@ -348,6 +349,7 @@ html.lenis {
                   </div>
 
                   <input type="submit" data-wait="Even geduld..." data-form="submit-btn" class="button_main_wrap w-button" value="Verzenden">
+                  <p class="smf-form-error" role="alert" hidden="" style="margin:14px 0 16px;padding:12px 14px;border:1px solid #c0392b;border-radius:8px;background:#fdf3f2;color:#8a1f14;font-size:14px;line-height:1.6;text-align:start;">We konden je formulier niet verzenden. Probeer het opnieuw. Lukt het nog steeds niet, schrijf dan naar info@syrianmosaicfoundation.org of via WhatsApp naar +963 993 858 064.</p>
                   <div class="form-step-nav">
                     <div data-form="back-btn" class="button_main_wrap is-nav">
                       <div class="button_main_text">Terug</div>
@@ -502,4 +504,5 @@ html.lenis {
 
 
 <!-- Cloudflare Web Analytics --><script defer="" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;c16ac2a200d74d13b71fb2e9c4940735&quot;}"></script><!-- End Cloudflare Web Analytics -->
+<script src="../forms.js?v=20261224" defer=""></script>
 </body></html>

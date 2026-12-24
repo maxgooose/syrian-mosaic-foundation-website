@@ -76,7 +76,8 @@
     "selectDefault": "Select",
     "howItWorksFullDesc": "Fill out the form below and our team will review your application. We'll reach out to discuss opportunities that match your skills and availability. Volunteers may serve remotely or on-site in Syria depending on the role.",
     "submitting": "Submitting...",
-    "pageDescription": "Volunteer with the Syrian Mosaic Foundation — join heritage restoration, community programs, and cultural initiatives on the ground in Syria."
+    "pageDescription": "Volunteer with the Syrian Mosaic Foundation — join heritage restoration, community programs, and cultural initiatives on the ground in Syria.",
+    "formError": "We could not send your form. Please try again. If it still fails, write to info@syrianmosaicfoundation.org or WhatsApp +963 993 858 064."
   },
   "ar": {
     "pageTitle": "التطوع | مؤسسة الموزاييك السورية",
@@ -155,7 +156,8 @@
     "selectDefault": "اختر",
     "howItWorksFullDesc": "املأ النموذج أدناه وسيراجع فريقنا طلبك. سنتواصل معك لمناقشة الفرص التي تتناسب مع مهاراتك وتوفرك. قد يخدم المتطوعون عن بُعد أو في الموقع في سوريا حسب الدور.",
     "submitting": "جارٍ الإرسال...",
-    "pageDescription": "تطوّع مع مؤسسة الموزاييك السورية — شارك في ترميم التراث والبرامج المجتمعية والمبادرات الثقافية على الأرض في سوريا."
+    "pageDescription": "تطوّع مع مؤسسة الموزاييك السورية — شارك في ترميم التراث والبرامج المجتمعية والمبادرات الثقافية على الأرض في سوريا.",
+    "formError": "تعذّر إرسال النموذج. يرجى المحاولة مرة أخرى. إذا استمرت المشكلة، راسلنا على info@syrianmosaicfoundation.org أو عبر واتساب ⁦+963 993 858 064⁩."
   },
   "he": {
     "pageTitle": "התנדבות | קרן המוזאיק הסורית",
@@ -234,7 +236,8 @@
     "selectDefault": "בחרו",
     "howItWorksFullDesc": "מלאו את הטופס למטה והצוות שלנו יבדוק את הבקשה שלכם. ניצור קשר לדון בהזדמנויות המתאימות לכישוריכם ולזמינות שלכם. מתנדבים יכולים לשרת מרחוק או בשטח בסוריה בהתאם לתפקיד.",
     "submitting": "שולח...",
-    "pageDescription": "התנדבו עם קרן המוזאיק הסורי — הצטרפו לשימור מורשת, תוכניות קהילתיות ויוזמות תרבות בשטח בסוריה."
+    "pageDescription": "התנדבו עם קרן המוזאיק הסורי — הצטרפו לשימור מורשת, תוכניות קהילתיות ויוזמות תרבות בשטח בסוריה.",
+    "formError": "לא הצלחנו לשלוח את הטופס. נסו שוב. אם הבעיה נמשכת, כתבו לנו אל info@syrianmosaicfoundation.org או בוואטסאפ ⁦+963 993 858 064⁩."
   },
   "es": {
     "pageTitle": "Voluntariado | Fundación Mosaico Sirio",
@@ -313,7 +316,8 @@
     "selectDefault": "Seleccionar",
     "howItWorksFullDesc": "Completa el formulario a continuación y nuestro equipo revisará tu solicitud. Nos comunicaremos para discutir oportunidades que coincidan con tus habilidades y disponibilidad. Los voluntarios pueden servir de forma remota o presencial en Siria según el rol.",
     "submitting": "Enviando...",
-    "pageDescription": "Sé voluntario con la Fundación Mosaico Sirio: únete a la restauración del patrimonio, programas comunitarios e iniciativas culturales sobre el terreno en Siria."
+    "pageDescription": "Sé voluntario con la Fundación Mosaico Sirio: únete a la restauración del patrimonio, programas comunitarios e iniciativas culturales sobre el terreno en Siria.",
+    "formError": "No pudimos enviar tu formulario. Inténtalo de nuevo. Si sigue fallando, escríbenos a info@syrianmosaicfoundation.org o por WhatsApp al +963 993 858 064."
   },
   "it": {
     "pageTitle": "Volontariato | Fondazione Mosaico Siriano",
@@ -392,7 +396,8 @@
     "selectDefault": "Seleziona",
     "howItWorksFullDesc": "Compila il modulo qui sotto e il nostro team esaminerà la tua candidatura. Ti contatteremo per discutere le opportunità che corrispondono alle tue competenze e disponibilità. I volontari possono prestare servizio da remoto o in loco in Siria a seconda del ruolo.",
     "submitting": "Invio in corso...",
-    "pageDescription": "Fai volontariato con la Fondazione Mosaico Siriano: partecipa al restauro del patrimonio, ai programmi comunitari e alle iniziative culturali sul campo in Siria."
+    "pageDescription": "Fai volontariato con la Fondazione Mosaico Siriano: partecipa al restauro del patrimonio, ai programmi comunitari e alle iniziative culturali sul campo in Siria.",
+    "formError": "Non siamo riusciti a inviare il modulo. Riprova. Se il problema continua, scrivici a info@syrianmosaicfoundation.org o su WhatsApp al +963 993 858 064."
   },
   "nl": {
     "pageTitle": "Vrijwilliger | Syrische Mozaïek Stichting",
@@ -471,6 +476,7 @@
     "selectDefault": "Selecteer",
     "howItWorksFullDesc": "Vul het onderstaande formulier in en ons team beoordeelt je aanmelding. We nemen contact op om mogelijkheden te bespreken die passen bij je vaardigheden en beschikbaarheid. Vrijwilligers kunnen op afstand of op locatie in Syrië dienen, afhankelijk van de rol.",
     "submitting": "Verzenden...",
-    "pageDescription": "Word vrijwilliger bij de Syrian Mosaic Foundation — help mee met erfgoedrestauratie, gemeenschapsprogramma's en culturele initiatieven in Syrië."
+    "pageDescription": "Word vrijwilliger bij de Syrian Mosaic Foundation — help mee met erfgoedrestauratie, gemeenschapsprogramma's en culturele initiatieven in Syrië.",
+    "formError": "We konden je formulier niet verzenden. Probeer het opnieuw. Lukt het nog steeds niet, schrijf dan naar info@syrianmosaicfoundation.org of via WhatsApp naar +963 993 858 064."
   }
 }

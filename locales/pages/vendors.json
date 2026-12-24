@@ -37,7 +37,8 @@
     "s034": "Relevant Experience / Past Work",
     "s035": "Availability / Timeline",
     "s036": "Hourly rates, project-based pricing… (if available)",
-    "s037": "e.g. Available from October 2026"
+    "s037": "e.g. Available from October 2026",
+    "formError": "We could not send your form. Please try again. If it still fails, write to info@syrianmosaicfoundation.org or WhatsApp +963 993 858 064."
   },
   "ar": {
     "s000": "الرئيسية",
@@ -77,7 +78,8 @@
     "s034": "الخبرة ذات الصلة / الأعمال السابقة",
     "s035": "التوفر / الجدول الزمني",
     "s036": "أسعار بالساعة، تسعير حسب المشروع… (إن وجد)",
-    "s037": "مثال: متاح اعتباراً من تشرين الأول 2026"
+    "s037": "مثال: متاح اعتباراً من تشرين الأول 2026",
+    "formError": "تعذّر إرسال النموذج. يرجى المحاولة مرة أخرى. إذا استمرت المشكلة، راسلنا على info@syrianmosaicfoundation.org أو عبر واتساب ⁦+963 993 858 064⁩."
   },
   "he": {
     "s000": "דף הבית",
@@ -117,7 +119,8 @@
     "s034": "ניסיון רלוונטי / עבודות קודמות",
     "s035": "זמינות / לוח זמנים",
     "s036": "תעריף שעתי, תמחור לפי פרויקט… (אם קיים)",
-    "s037": "לדוגמה: זמין מאוקטובר 2026"
+    "s037": "לדוגמה: זמין מאוקטובר 2026",
+    "formError": "לא הצלחנו לשלוח את הטופס. נסו שוב. אם הבעיה נמשכת, כתבו לנו אל info@syrianmosaicfoundation.org או בוואטסאפ ⁦+963 993 858 064⁩."
   },
   "es": {
     "s000": "Inicio",
@@ -157,7 +160,8 @@
     "s034": "Experiencia Relevante / Trabajos Anteriores",
     "s035": "Disponibilidad / Cronograma",
     "s036": "Tarifas por hora, precios por proyecto… (si están disponibles)",
-    "s037": "Ej.: Disponible desde octubre de 2026"
+    "s037": "Ej.: Disponible desde octubre de 2026",
+    "formError": "No pudimos enviar tu formulario. Inténtalo de nuevo. Si sigue fallando, escríbenos a info@syrianmosaicfoundation.org o por WhatsApp al +963 993 858 064."
   },
   "it": {
     "s000": "Home",
@@ -197,7 +201,8 @@
     "s034": "Esperienza Rilevante / Lavori Precedenti",
     "s035": "Disponibilità / Tempistiche",
     "s036": "Tariffe orarie, prezzi a progetto… (se disponibili)",
-    "s037": "Es.: Disponibile da ottobre 2026"
+    "s037": "Es.: Disponibile da ottobre 2026",
+    "formError": "Non siamo riusciti a inviare il modulo. Riprova. Se il problema continua, scrivici a info@syrianmosaicfoundation.org o su WhatsApp al +963 993 858 064."
   },
   "nl": {
     "s000": "Home",
@@ -237,6 +242,7 @@
     "s034": "Relevante Ervaring / Eerder Werk",
     "s035": "Beschikbaarheid / Planning",
     "s036": "Uurtarieven, projectprijzen… (indien beschikbaar)",
-    "s037": "Bijv. beschikbaar vanaf oktober 2026"
+    "s037": "Bijv. beschikbaar vanaf oktober 2026",
+    "formError": "We konden je formulier niet verzenden. Probeer het opnieuw. Lukt het nog steeds niet, schrijf dan naar info@syrianmosaicfoundation.org of via WhatsApp naar +963 993 858 064."
   }
 }

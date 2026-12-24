@@ -52,7 +52,8 @@
     "altDamascusOldCity": "Damascus old city",
     "altAleppoCity": "Aleppo citadel",
     "altNofaraCafe": "Nofara cafe, Damascus",
-    "altDamascusViewpoint": "Damascus viewpoint"
+    "altDamascusViewpoint": "Damascus viewpoint",
+    "formError": "We could not send your form. Please try again. If it still fails, write to info@syrianmosaicfoundation.org or WhatsApp +963 993 858 064."
   },
   "ar": {
     "pageTitle": "حجز رحلة | مؤسسة الموزاييك السورية",
@@ -107,7 +108,8 @@
     "altDamascusOldCity": "المدينة القديمة في دمشق",
     "altAleppoCity": "قلعة حلب",
     "altNofaraCafe": "مقهى النوفرة، دمشق",
-    "altDamascusViewpoint": "إطلالة على دمشق"
+    "altDamascusViewpoint": "إطلالة على دمشق",
+    "formError": "تعذّر إرسال النموذج. يرجى المحاولة مرة أخرى. إذا استمرت المشكلة، راسلنا على info@syrianmosaicfoundation.org أو عبر واتساب ⁦+963 993 858 064⁩."
   },
   "he": {
     "pageTitle": "הזמנת טיול | קרן המוזאיק הסורית",
@@ -162,7 +164,8 @@
     "altDamascusOldCity": "העיר העתיקה של דמשק",
     "altAleppoCity": "מצודת חלב",
     "altNofaraCafe": "בית קפה נופרה, דמשק",
-    "altDamascusViewpoint": "תצפית על דמשק"
+    "altDamascusViewpoint": "תצפית על דמשק",
+    "formError": "לא הצלחנו לשלוח את הטופס. נסו שוב. אם הבעיה נמשכת, כתבו לנו אל info@syrianmosaicfoundation.org או בוואטסאפ ⁦+963 993 858 064⁩."
   },
   "es": {
     "pageTitle": "Reserva de Viaje | Fundación Mosaico Sirio",
@@ -217,7 +220,8 @@
     "altDamascusOldCity": "Ciudad vieja de Damasco",
     "altAleppoCity": "Ciudadela de Alepo",
     "altNofaraCafe": "Café Nofara, Damasco",
-    "altDamascusViewpoint": "Mirador de Damasco"
+    "altDamascusViewpoint": "Mirador de Damasco",
+    "formError": "No pudimos enviar tu formulario. Inténtalo de nuevo. Si sigue fallando, escríbenos a info@syrianmosaicfoundation.org o por WhatsApp al +963 993 858 064."
   },
   "it": {
     "pageTitle": "Prenotazione Viaggio | Fondazione Mosaico Siriano",
@@ -272,7 +276,8 @@
     "altDamascusOldCity": "Città vecchia di Damasco",
     "altAleppoCity": "Cittadella di Aleppo",
     "altNofaraCafe": "Caffè Nofara, Damasco",
-    "altDamascusViewpoint": "Veduta di Damasco"
+    "altDamascusViewpoint": "Veduta di Damasco",
+    "formError": "Non siamo riusciti a inviare il modulo. Riprova. Se il problema continua, scrivici a info@syrianmosaicfoundation.org o su WhatsApp al +963 993 858 064."
   },
   "nl": {
     "pageTitle": "Reisboeking | Syrische Mozaïek Stichting",
@@ -327,6 +332,7 @@
     "altDamascusOldCity": "Oude stad van Damascus",
     "altAleppoCity": "Citadel van Aleppo",
     "altNofaraCafe": "Nofara café, Damascus",
-    "altDamascusViewpoint": "Uitzichtpunt Damascus"
+    "altDamascusViewpoint": "Uitzichtpunt Damascus",
+    "formError": "We konden je formulier niet verzenden. Probeer het opnieuw. Lukt het nog steeds niet, schrijf dan naar info@syrianmosaicfoundation.org of via WhatsApp naar +963 993 858 064."
   }
 }

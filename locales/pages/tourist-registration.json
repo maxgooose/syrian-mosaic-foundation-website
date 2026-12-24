@@ -54,7 +54,8 @@
     "france": "France",
     "germany": "Germany",
     "syriaCountry": "Syria",
-    "pageDescription": "Register as a heritage tourist with the Syrian Mosaic Foundation and experience Syria's living history with trusted local partners."
+    "pageDescription": "Register as a heritage tourist with the Syrian Mosaic Foundation and experience Syria's living history with trusted local partners.",
+    "formError": "We could not send your form. Please try again. If it still fails, write to info@syrianmosaicfoundation.org or WhatsApp +963 993 858 064."
   },
   "ar": {
     "pageTitle": "تسجيل رحلة التراث | مؤسسة الموزاييك السورية",
@@ -111,7 +112,8 @@
     "france": "فرنسا",
     "germany": "ألمانيا",
     "syriaCountry": "سوريا",
-    "pageDescription": "سجّل كسائح تراثٍ مع مؤسسة الموزاييك السورية واختبر تاريخ سوريا الحيّ مع شركاء محليين موثوقين."
+    "pageDescription": "سجّل كسائح تراثٍ مع مؤسسة الموزاييك السورية واختبر تاريخ سوريا الحيّ مع شركاء محليين موثوقين.",
+    "formError": "تعذّر إرسال النموذج. يرجى المحاولة مرة أخرى. إذا استمرت المشكلة، راسلنا على info@syrianmosaicfoundation.org أو عبر واتساب ⁦+963 993 858 064⁩."
   },
   "he": {
     "pageTitle": "הרשמה לטיול מורשת | קרן המוזאיק הסורית",
@@ -168,7 +170,8 @@
     "france": "צרפת",
     "germany": "גרמניה",
     "syriaCountry": "סוריה",
-    "pageDescription": "הירשמו כתיירי מורשת עם קרן המוזאיק הסורי וחוו את ההיסטוריה החיה של סוריה עם שותפים מקומיים אמינים."
+    "pageDescription": "הירשמו כתיירי מורשת עם קרן המוזאיק הסורי וחוו את ההיסטוריה החיה של סוריה עם שותפים מקומיים אמינים.",
+    "formError": "לא הצלחנו לשלוח את הטופס. נסו שוב. אם הבעיה נמשכת, כתבו לנו אל info@syrianmosaicfoundation.org או בוואטסאפ ⁦+963 993 858 064⁩."
   },
   "es": {
     "pageTitle": "Registro de Viaje de Patrimonio | Fundación Mosaico Sirio",
@@ -225,7 +228,8 @@
     "france": "Francia",
     "germany": "Alemania",
     "syriaCountry": "Siria",
-    "pageDescription": "Regístrate como turista de patrimonio con la Fundación Mosaico Sirio y vive la historia viva de Siria con socios locales de confianza."
+    "pageDescription": "Regístrate como turista de patrimonio con la Fundación Mosaico Sirio y vive la historia viva de Siria con socios locales de confianza.",
+    "formError": "No pudimos enviar tu formulario. Inténtalo de nuevo. Si sigue fallando, escríbenos a info@syrianmosaicfoundation.org o por WhatsApp al +963 993 858 064."
   },
   "it": {
     "pageTitle": "Registrazione Viaggio del Patrimonio | Fondazione Mosaico Siriano",
@@ -282,7 +286,8 @@
     "france": "Francia",
     "germany": "Germania",
     "syriaCountry": "Siria",
-    "pageDescription": "Registrati come turista del patrimonio con la Fondazione Mosaico Siriano e vivi la storia viva della Siria con partner locali affidabili."
+    "pageDescription": "Registrati come turista del patrimonio con la Fondazione Mosaico Siriano e vivi la storia viva della Siria con partner locali affidabili.",
+    "formError": "Non siamo riusciti a inviare il modulo. Riprova. Se il problema continua, scrivici a info@syrianmosaicfoundation.org o su WhatsApp al +963 993 858 064."
   },
   "nl": {
     "pageTitle": "Erfgoedreis Registratie | Syrische Mozaïek Stichting",
@@ -339,6 +344,7 @@
     "france": "Frankrijk",
     "germany": "Duitsland",
     "syriaCountry": "Syrië",
-    "pageDescription": "Registreer als erfgoedtoerist bij de Syrian Mosaic Foundation en beleef de levende geschiedenis van Syrië met betrouwbare lokale partners."
+    "pageDescription": "Registreer als erfgoedtoerist bij de Syrian Mosaic Foundation en beleef de levende geschiedenis van Syrië met betrouwbare lokale partners.",
+    "formError": "We konden je formulier niet verzenden. Probeer het opnieuw. Lukt het nog steeds niet, schrijf dan naar info@syrianmosaicfoundation.org of via WhatsApp naar +963 993 858 064."
   }
 }

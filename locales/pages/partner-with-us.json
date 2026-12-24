@@ -35,7 +35,8 @@
     "s032": "Group tours, private tours, transport, guides…",
     "s033": "e.g. 8 years operating cultural tours",
     "s034": "Past clients or partners we may contact",
-    "s035": "Heritage, coexistence, and respectful cultural tourism — tell us how your work reflects these values."
+    "s035": "Heritage, coexistence, and respectful cultural tourism — tell us how your work reflects these values.",
+    "formError": "We could not send your form. Please try again. If it still fails, write to info@syrianmosaicfoundation.org or WhatsApp +963 993 858 064."
   },
   "ar": {
     "s000": "الرئيسية",
@@ -73,7 +74,8 @@
     "s032": "جولات جماعية، جولات خاصة، نقل، مرشدون…",
     "s033": "مثال: 8 سنوات في تنظيم الجولات الثقافية",
     "s034": "عملاء أو شركاء سابقون يمكننا التواصل معهم",
-    "s035": "التراث والتعايش والسياحة الثقافية المحترمة — أخبرنا كيف يعكس عملك هذه القيم."
+    "s035": "التراث والتعايش والسياحة الثقافية المحترمة — أخبرنا كيف يعكس عملك هذه القيم.",
+    "formError": "تعذّر إرسال النموذج. يرجى المحاولة مرة أخرى. إذا استمرت المشكلة، راسلنا على info@syrianmosaicfoundation.org أو عبر واتساب ⁦+963 993 858 064⁩."
   },
   "he": {
     "s000": "דף הבית",
@@ -111,7 +113,8 @@
     "s032": "סיורי קבוצות, סיורים פרטיים, הסעות, מדריכים…",
     "s033": "לדוגמה: 8 שנות הפעלת סיורי תרבות",
     "s034": "לקוחות או שותפים קודמים שנוכל לפנות אליהם",
-    "s035": "מורשת, דו-קיום ותיירות תרבותית מכבדת — ספרו לנו כיצד עבודתכם משקפת ערכים אלה."
+    "s035": "מורשת, דו-קיום ותיירות תרבותית מכבדת — ספרו לנו כיצד עבודתכם משקפת ערכים אלה.",
+    "formError": "לא הצלחנו לשלוח את הטופס. נסו שוב. אם הבעיה נמשכת, כתבו לנו אל info@syrianmosaicfoundation.org או בוואטסאפ ⁦+963 993 858 064⁩."
   },
   "es": {
     "s000": "Inicio",
@@ -149,7 +152,8 @@
     "s032": "Tours grupales, tours privados, transporte, guías…",
     "s033": "Ej.: 8 años operando tours culturales",
     "s034": "Clientes o socios anteriores con quienes podamos contactar",
-    "s035": "Patrimonio, coexistencia y turismo cultural respetuoso — cuéntanos cómo tu trabajo refleja estos valores."
+    "s035": "Patrimonio, coexistencia y turismo cultural respetuoso — cuéntanos cómo tu trabajo refleja estos valores.",
+    "formError": "No pudimos enviar tu formulario. Inténtalo de nuevo. Si sigue fallando, escríbenos a info@syrianmosaicfoundation.org o por WhatsApp al +963 993 858 064."
   },
   "it": {
     "s000": "Home",
@@ -187,7 +191,8 @@
     "s032": "Tour di gruppo, tour privati, trasporti, guide…",
     "s033": "Es.: 8 anni di tour culturali",
     "s034": "Clienti o partner precedenti che possiamo contattare",
-    "s035": "Patrimonio, coesistenza e turismo culturale rispettoso — raccontaci come il tuo lavoro riflette questi valori."
+    "s035": "Patrimonio, coesistenza e turismo culturale rispettoso — raccontaci come il tuo lavoro riflette questi valori.",
+    "formError": "Non siamo riusciti a inviare il modulo. Riprova. Se il problema continua, scrivici a info@syrianmosaicfoundation.org o su WhatsApp al +963 993 858 064."
   },
   "nl": {
     "s000": "Home",
@@ -225,6 +230,7 @@
     "s032": "Groepsreizen, privétours, vervoer, gidsen…",
     "s033": "Bijv. 8 jaar ervaring met culturele reizen",
     "s034": "Eerdere klanten of partners die we mogen benaderen",
-    "s035": "Erfgoed, samenleven en respectvol cultureel toerisme — vertel ons hoe jouw werk deze waarden weerspiegelt."
+    "s035": "Erfgoed, samenleven en respectvol cultureel toerisme — vertel ons hoe jouw werk deze waarden weerspiegelt.",
+    "formError": "We konden je formulier niet verzenden. Probeer het opnieuw. Lukt het nog steeds niet, schrijf dan naar info@syrianmosaicfoundation.org of via WhatsApp naar +963 993 858 064."
   }
 }

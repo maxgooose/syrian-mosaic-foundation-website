@@ -92,7 +92,7 @@
   <link rel="canonical" href="https://syrianmosaicfoundation.org/nl/recognition.html">
   <meta property="og:url" content="https://syrianmosaicfoundation.org/nl/recognition.html">
   <meta property="og:locale" content="nl_NL">
-<script src="../i18n.js?v=20261224"></script>
+<script src="../i18n.js?v=20261224b"></script>
 </head>
 <body>
 <header class="header">
@@ -123,6 +123,7 @@
     </div>
 
     <form action="https://formspree.io/f/mvzozenq" method="POST" id="appForm">
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
         <input type="hidden" name="_subject" value="New Voices from the Field Submission">
         <input type="hidden" name="formType" value="Voices from the Field">
         <div class="form-title">Deel je Reflectie</div>
@@ -144,6 +145,7 @@
                 </div>
         <div class="submit-section">
             <button type="submit" class="submit-btn" id="submitBtn">Reflectie Versturen</button>
+            <p class="smf-form-error" role="alert" hidden="" style="margin:14px 0 16px;padding:12px 14px;border:1px solid #c0392b;border-radius:8px;background:#fdf3f2;color:#8a1f14;font-size:14px;line-height:1.6;text-align:start;">We konden je formulier niet verzenden. Probeer het opnieuw. Lukt het nog steeds niet, schrijf dan naar info@syrianmosaicfoundation.org of via WhatsApp naar +963 993 858 064.</p>
             <p class="submit-note">Beoordeeld door SMF vóór publicatie — niet automatisch gepubliceerd.</p>
         </div>
     </form>
@@ -180,4 +182,5 @@ document.getElementById('appForm').addEventListener('submit', function () {
 
 
 <!-- Cloudflare Web Analytics --><script defer="" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;c16ac2a200d74d13b71fb2e9c4940735&quot;}"></script><!-- End Cloudflare Web Analytics -->
+<script src="../forms.js?v=20261224" defer=""></script>
 </body></html>
