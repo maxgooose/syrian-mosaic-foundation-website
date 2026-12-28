@@ -12,6 +12,14 @@
  * If this script does not load, or the browser lacks fetch/FormData, nothing is intercepted and
  * the form posts the old way.
  *
+ * The volunteer form is kept in the foundation's own store, which has no monthly limit. Its
+ * action is the store, and data-forward names the Formspree form that still gets a copy:
+ *   1. the form goes to the store; when the store has it, the application is safe
+ *   2. the store says whether to forward: if so, the same form also goes to Formspree (the email
+ *      notice the team already gets); then the thank-you page, whatever Formspree answers
+ *   3. if the store cannot be reached or does not accept, the form goes to Formspree as above
+ * Without scripts the browser posts the form to the store, which answers with the thank-you page.
+ *
  * Each form carries:
  *   <input type="text" name="_gotcha" ...>      hidden trap field for spam bots
  *   <p class="smf-form-error" hidden>...</p>    the failure message (translated by the i18n build)
@@ -22,6 +30,8 @@
 
   var THANK_YOU = 'thank-you.html'; // relative: /thank-you.html at the root, /ar/thank-you.html in a locale
   var TIMEOUT_MS = 20000;
+  var STORE_TIMEOUT_MS = 12000;
+  var FORWARD_WAIT_MS = 6000; // longest wait for Formspree's answer once the store has the form
   var EMAIL = 'info@syrianmosaicfoundation.org';
   var WHATSAPP = '+963 993 858 064';
 
@@ -57,8 +67,57 @@
     el.appendChild(frag);
   }
 
+  // One request with a time limit. Exactly one of the two callbacks runs: onAnswer with the
+  // response, or onFail when there is no connection or no answer in time.
+  function post(url, opts, ms, onAnswer, onFail) {
+    var settled = false;
+    var timer = null;
+    var ctrl = window.AbortController ? new AbortController() : null;
+    function once(fn) {
+      return function (arg) {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        fn(arg);
+      };
+    }
+    var failed = once(onFail);
+    timer = setTimeout(function () {
+      failed();
+      if (ctrl) { try { ctrl.abort(); } catch (e2) {} }
+    }, ms);
+    if (ctrl) opts.signal = ctrl.signal;
+    fetch(url, opts).then(once(onAnswer), failed);
+  }
+
+  function acceptedJson(res) {
+    try {
+      var type = (res.headers && res.headers.get('content-type')) || '';
+      return res.ok && /json/i.test(type);
+    } catch (e3) {
+      return false;
+    }
+  }
+
+  // The form as a urlencoded body (a plain cross-origin POST, no preflight), plus the page's
+  // language and path for the store. null when this browser cannot build it.
+  function encode(data) {
+    if (!data.forEach) return null;
+    var parts = [];
+    try {
+      data.forEach(function (value, name) {
+        if (typeof value === 'string') parts.push(encodeURIComponent(name) + '=' + encodeURIComponent(value));
+      });
+      parts.push('_lang=' + encodeURIComponent(document.documentElement.lang || ''));
+      parts.push('_page=' + encodeURIComponent(window.location.pathname));
+    } catch (e) {
+      return null;
+    }
+    return parts.join('&');
+  }
+
   function init() {
-    var forms = document.querySelectorAll('form[action^="https://formspree.io/f/"]');
+    var forms = document.querySelectorAll('form[action^="https://formspree.io/f/"], form[data-forward^="https://formspree.io/f/"]');
     for (var i = 0; i < forms.length; i++) wire(forms[i]);
   }
 
@@ -66,7 +125,10 @@
     if (form.getAttribute('data-smf-wired')) return;
     form.setAttribute('data-smf-wired', '1');
 
-    var action = form.getAttribute('action');
+    // A form with data-forward posts to our own store (its action) and Formspree gets a copy.
+    var forwardTo = form.getAttribute('data-forward');
+    var storeUrl = forwardTo ? form.getAttribute('action') : null;
+    var action = forwardTo || form.getAttribute('action'); // the Formspree form
     var btn = form.querySelector('button[type="submit"], input[type="submit"]');
     var isInput = !!btn && btn.tagName === 'INPUT';
     var label = btn ? (isInput ? btn.value : btn.innerHTML) : null;
@@ -116,6 +178,56 @@
       showError();
     }
 
+    function thankYou() {
+      // replace(): the Back button then skips the sent form, so it is not sent twice by mistake.
+      window.location.replace(THANK_YOU);
+    }
+
+    function sendToFormspree(data) {
+      // redirect:'manual' so a redirect (for example to a check page) is never mistaken for "accepted".
+      var opts = { method: 'POST', body: data, headers: { Accept: 'application/json' }, redirect: 'manual' };
+      post(action, opts, TIMEOUT_MS, function (res) {
+        if (acceptedJson(res)) { thankYou(); return; }
+        if (storeUrl) form.setAttribute('action', action); // "the old way" is Formspree's own page
+        nativeSubmit(form);
+      }, fail);
+    }
+
+    // The store already has the application: send Formspree its copy and move on. keepalive lets
+    // the copy finish even if the wait runs out and the page changes first.
+    function forwardCopy(data) {
+      var gone = false;
+      function go() {
+        if (gone) return;
+        gone = true;
+        thankYou();
+      }
+      setTimeout(go, FORWARD_WAIT_MS);
+      try {
+        fetch(action, { method: 'POST', body: data, headers: { Accept: 'application/json' }, keepalive: true }).then(go, go);
+      } catch (e) {
+        go();
+      }
+    }
+
+    function sendToStore(data) {
+      var body = encode(data);
+      function fallBack() { sendToFormspree(data); }
+      if (body === null) { fallBack(); return; }
+      var opts = {
+        method: 'POST',
+        body: body,
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8', Accept: 'application/json' }
+      };
+      post(storeUrl, opts, STORE_TIMEOUT_MS, function (res) {
+        if (!acceptedJson(res)) { fallBack(); return; }
+        res.json().then(function (answer) {
+          if (!answer || answer.ok !== true) { fallBack(); return; }
+          if (answer.forward === true) forwardCopy(data); else thankYou();
+        }, fallBack);
+      }, fallBack);
+    }
+
     // Registered after the page's own submit handler, so a page that cancels the submit is respected.
     form.addEventListener('submit', function (e) {
       sawSubmit = true;
@@ -129,37 +241,7 @@
       try { data = new FormData(form); } catch (err) { nativeSubmit(form); return; }
       showBusy();
 
-      var settled = false;
-      var timer = null;
-      var ctrl = window.AbortController ? new AbortController() : null;
-      function once(fn) {
-        return function (arg) {
-          if (settled) return;
-          settled = true;
-          clearTimeout(timer);
-          fn(arg);
-        };
-      }
-      var onFail = once(fail);
-      timer = setTimeout(function () {
-        onFail();
-        if (ctrl) { try { ctrl.abort(); } catch (e2) {} }
-      }, TIMEOUT_MS);
-
-      // redirect:'manual' so a redirect (for example to a check page) is never mistaken for "accepted".
-      var opts = { method: 'POST', body: data, headers: { Accept: 'application/json' }, redirect: 'manual' };
-      if (ctrl) opts.signal = ctrl.signal;
-
-      fetch(action, opts).then(once(function (res) {
-        var accepted = false;
-        try {
-          var type = (res.headers && res.headers.get('content-type')) || '';
-          accepted = res.ok && /json/i.test(type);
-        } catch (e3) {}
-        // replace(): the Back button then skips the sent form, so it is not sent twice by mistake.
-        if (accepted) window.location.replace(THANK_YOU);
-        else nativeSubmit(form);
-      }), onFail);
+      if (storeUrl) sendToStore(data); else sendToFormspree(data);
     });
 
     // The booking form's multi-step script cancels the click on Submit and never submits the form.
