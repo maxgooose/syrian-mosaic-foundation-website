@@ -929,3 +929,8 @@ body.treg-body .treg-lang__options a.lang-active {
     .reveal { opacity: 1; transform: none; transition: none; }
     .treg-hero__scroll-line { animation: none; }
 }
+
+/* Arabic: no letter-spacing, because spacing pulls joined Arabic letters apart. The coupon code is Latin and stays spaced. */
+html[lang="ar"] body.treg-body [class*="treg-"]:not(.treg-coupon-banner__code) {
+    letter-spacing: 0 !important;
+}
