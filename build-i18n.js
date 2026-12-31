@@ -293,9 +293,12 @@ function translateCommon($, lang) {
     });
   }
 
-  // The organisation's name where it stands on its own: the site-name tag, the logo text in the
-  // simple header (volunteer, registration and partner pages) and logo alt text. Translated only
-  // for a language that has siteName in common.json; the others keep the English name.
+  // The header brand name (a.logo-text on the volunteer, registration and partner pages) stays
+  // "Syrian Mosaic Foundation" in English in every language until the owner decides otherwise.
+
+  // The organisation's name where it stands on its own outside the header: the site-name tag,
+  // logo alt text and the line above the Trips page heading. Translated only for a language that
+  // has siteName in common.json; the others keep the English name.
   const enName = common.en.siteName;
   if (enName && t.siteName && t.siteName !== enName) {
     $('meta[property="og:site_name"]').each(function () {
@@ -304,7 +307,7 @@ function translateCommon($, lang) {
     $('img[alt]').each(function () {
       if (($(this).attr('alt') || '').trim() === enName) $(this).attr('alt', t.siteName);
     });
-    $('a.logo-text, .treg-hero__eyebrow').each(function () {
+    $('.treg-hero__eyebrow').each(function () {
       if ($(this).text().trim() === enName) $(this).text(t.siteName);
     });
   }
