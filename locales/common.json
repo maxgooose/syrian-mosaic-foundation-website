@@ -2,6 +2,7 @@
   "en": {
     "lang": "en",
     "dir": "ltr",
+    "siteName": "Syrian Mosaic Foundation",
     "nav": {
       "home": "Home",
       "news": "News",
@@ -46,6 +47,7 @@
   "ar": {
     "lang": "ar",
     "dir": "rtl",
+    "siteName": "مؤسسة الموزاييك السورية",
     "nav": {
       "home": "الرئيسية",
       "news": "الأخبار",

@@ -293,10 +293,20 @@ function translateCommon($, lang) {
     });
   }
 
-  // Simple header for custom pages (volunteer, registration pages)
-  const logoText = $('a.logo-text');
-  if (logoText.length) {
-    // Keep "Syrian Mosaic Foundation" as brand name in all languages
+  // The organisation's name where it stands on its own: the site-name tag, the logo text in the
+  // simple header (volunteer, registration and partner pages) and logo alt text. Translated only
+  // for a language that has siteName in common.json; the others keep the English name.
+  const enName = common.en.siteName;
+  if (enName && t.siteName && t.siteName !== enName) {
+    $('meta[property="og:site_name"]').each(function () {
+      if (($(this).attr('content') || '').trim() === enName) $(this).attr('content', t.siteName);
+    });
+    $('img[alt]').each(function () {
+      if (($(this).attr('alt') || '').trim() === enName) $(this).attr('alt', t.siteName);
+    });
+    $('a.logo-text, .treg-hero__eyebrow').each(function () {
+      if ($(this).text().trim() === enName) $(this).text(t.siteName);
+    });
   }
 
   // Back link
@@ -350,7 +360,7 @@ const HTML_REPLACEMENTS = {
     // Our Partners description with spans + strong
     '.desti-cards-cnt .home-heading': {
       en: 'Our impact in <span class="green-highlight">Syria</span> is built on deep, trusted relationships\u2014with artisans, institutions, community leaders, and government officials who share our commitment to cultural renewal. At <strong>Syrian Mosaic Foundation</strong>, these partnerships are the foundation of every initiative we lead.',
-      ar: 'تأثيرنا في <span class="green-highlight">سوريا</span> مبني على علاقات عميقة وموثوقة\u2014مع الحرفيين والمؤسسات وقادة المجتمع والمسؤولين الحكوميين الذين يشاركوننا التزامنا بالتجديد الثقافي. في <strong>مؤسسة الموزاييك السورية</strong>، هذه الشراكات هي أساس كل مبادرة نقودها.',
+      ar: 'تأثيرنا في <span class="green-highlight">سوريا</span> مبني على علاقات عميقة وموثوقة \u2014 مع الحرفيين والمؤسسات وقادة المجتمع والمسؤولين الحكوميين الذين يشاركوننا التزامنا بالتجديد الثقافي. في <strong>مؤسسة الموزاييك السورية</strong>، هذه الشراكات هي أساس كل مبادرة نقودها.',
       he: 'ההשפעה שלנו ב<span class="green-highlight">סוריה</span> בנויה על יחסים עמוקים ומהימנים\u2014עם אומנים, מוסדות, מנהיגים קהילתיים ופקידי ממשל החולקים את מחויבותנו לחידוש תרבותי. ב<strong>קרן המוזאיק הסורית</strong>, שותפויות אלה הן הבסיס לכל יוזמה שאנו מובילים.',
       es: 'Nuestro impacto en <span class="green-highlight">Siria</span> se basa en relaciones profundas y de confianza\u2014con artesanos, instituciones, líderes comunitarios y funcionarios gubernamentales que comparten nuestro compromiso con la renovación cultural. En la <strong>Fundación Mosaico Sirio</strong>, estas alianzas son la base de cada iniciativa que lideramos.',
       it: 'Il nostro impatto in <span class="green-highlight">Siria</span> è costruito su relazioni profonde e fidate\u2014con artigiani, istituzioni, leader comunitari e funzionari governativi che condividono il nostro impegno per il rinnovamento culturale. Alla <strong>Fondazione Mosaico Siriano</strong>, queste partnership sono il fondamento di ogni iniziativa che guidiamo.',
@@ -394,6 +404,21 @@ const HTML_REPLACEMENTS = {
       nl: 'De gezichten achter<br>de <em>Missie</em>',
     },
   },
+  'trip-registration.html': {
+    // One sentence around the discount code in <strong>
+    '.treg-hotels__subdesc': {
+      en: 'Use code <strong class="treg-hotels__code-inline">SMF10</strong> when booking directly with any partner hotel for an exclusive 10% discount.',
+      ar: 'استخدم الرمز <strong class="treg-hotels__code-inline">SMF10</strong> عند الحجز مباشرةً مع أي فندق شريك للحصول على خصم حصري 10%.',
+    },
+  },
+  'partners-support.html': {
+    // The sentence ends in a link whose text is shared with the page menu (key s005). In Arabic the
+    // name takes another case ending after "راجع صفحة", so the sentence is translated as a whole.
+    '.notice-text:has(a[href="vendors.html"])': {
+      en: 'This path is for collaboration and support requests, not paid vendor work. Offering services or materials? See <a href="vendors.html">Vendors &amp; Suppliers</a>.',
+      ar: 'هذا المسار مخصص لطلبات التعاون والدعم، وليس لأعمال الموردين المدفوعة. هل تقدّم خدمات أو مواد؟ راجع صفحة <a href="vendors.html">الموردين والمقاولين</a>.',
+    },
+  },
   'impact.html': {
     '.hero-title': {
       en: 'Our Impact',
@@ -415,6 +440,12 @@ const HTML_REPLACEMENTS = {
     },
   },
   'news.html': {
+    // The founder's statement keeps its English title in the other languages; the Arabic site
+    // has its own Arabic statement page, so the Arabic news page shows that page's title.
+    '#founder-statement h2': {
+      en: '<bdi lang="en">My Story. My Work. My Commitment to Syria.</bdi>',
+      ar: 'قصتي. عملي. التزامي تجاه سوريا.',
+    },
     '.hero-title': {
       en: 'News &amp; Updates',
       ar: 'الأخبار والمستجدات',
@@ -450,6 +481,78 @@ function replaceWhole(text, en, to) {
   return text.replace(wholeWordPattern(en), () => to);
 }
 
+/**
+ * Exact-text replacements limited to the elements one selector matches. For strings too short or
+ * too common to be page-wide keys in locales/pages/*.json: "Home", "Close" or "USA" there would
+ * also rewrite every other place the word appears on the page.
+ * page -> [{ selector, attr (optional), texts: { 'English text': { lang: 'translation' } } }]
+ * Without `attr`, each text node directly inside a matched element is compared (trimmed) with the
+ * English text and replaced; with `attr`, that attribute's value is. A language with no
+ * translation keeps the English.
+ */
+const SIMPLE_FOOTER_LINKS = {
+  selector: '.simple-footer__link',
+  texts: {
+    'Home': { ar: 'الرئيسية' },
+    'Get Involved': { ar: 'شارك معنا' },
+    'Contact': { ar: 'تواصل' },
+  },
+};
+const SCOPED_REPLACEMENTS = {
+  'index.html': [
+    { selector: '.nl-popup__close', attr: 'aria-label', texts: { 'Close': { ar: 'إغلاق' } } },
+  ],
+  'team.html': [
+    { selector: '.member-modal__close', attr: 'aria-label', texts: { 'Close': { ar: 'إغلاق' } } },
+    { selector: '.founder-card__name', texts: { 'Joe Jajati': { ar: 'جو جاجاتي' } } },
+    {
+      selector: '.team-member__location',
+      texts: {
+        'New York, USA': { ar: 'نيويورك، الولايات المتحدة' },
+        'USA': { ar: 'الولايات المتحدة' },
+        'Syria': { ar: 'سوريا' },
+        'USA / Syria': { ar: 'الولايات المتحدة / سوريا' },
+        'South America': { ar: 'أمريكا الجنوبية' },
+      },
+    },
+  ],
+  // The Trips page has its own footer, which translateCommon() does not handle
+  'trip-registration.html': [
+    {
+      selector: '.treg-footer__nav-heading',
+      texts: { 'Explore': { ar: 'استكشف' }, 'Connect': { ar: 'تواصل' }, 'Follow': { ar: 'تابعنا' } },
+    },
+    {
+      selector: '.treg-footer__link',
+      texts: { 'Home': { ar: 'الرئيسية' }, 'Get Involved': { ar: 'شارك معنا' }, 'Email Us': { ar: 'راسلنا' } },
+    },
+  ],
+  'tourist-registration.html': [SIMPLE_FOOTER_LINKS],
+  'delegation-registration.html': [SIMPLE_FOOTER_LINKS],
+};
+
+function applyScopedReplacements($, lang, pageName) {
+  for (const rule of SCOPED_REPLACEMENTS[pageName] || []) {
+    const translationOf = (text) => {
+      const english = text.trim();
+      return Object.prototype.hasOwnProperty.call(rule.texts, english) ? rule.texts[english][lang] : undefined;
+    };
+    $(rule.selector).each(function () {
+      if (rule.attr) {
+        const translated = translationOf($(this).attr(rule.attr) || '');
+        if (translated) $(this).attr(rule.attr, translated);
+        return;
+      }
+      for (const child of this.children || []) {
+        if (child.type !== 'text' || !child.data) continue;
+        const translated = translationOf(child.data);
+        // keep the white space around the text as it was
+        if (translated) child.data = child.data.replace(child.data.trim(), () => translated);
+      }
+    });
+  }
+}
+
 /** Apply page-specific translations using a text replacement map */
 function translatePage($, lang, pageName) {
   const pageKey = pageName.replace('.html', '');
@@ -471,6 +574,9 @@ function translatePage($, lang, pageName) {
       }
     }
   }
+
+  // Then the short strings that are translated only inside one kind of element
+  applyScopedReplacements($, lang, pageName);
 
   // Build replacement map: English text -> translated text
   const replacements = {};
