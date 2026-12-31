@@ -412,6 +412,7 @@ const HTML_REPLACEMENTS = {
     '.treg-hotels__subdesc': {
       en: 'Use code <strong class="treg-hotels__code-inline">SMF10</strong> when booking directly with any partner hotel for an exclusive 10% discount.',
       ar: 'استخدم الرمز <strong class="treg-hotels__code-inline">SMF10</strong> عند الحجز مباشرةً مع أي فندق شريك للحصول على خصم حصري 10%.',
+      it: 'Usa il codice <strong class="treg-hotels__code-inline">SMF10</strong> prenotando direttamente presso un hotel partner per uno sconto esclusivo del 10%.',
     },
   },
   'partners-support.html': {
@@ -503,19 +504,19 @@ const SIMPLE_FOOTER_LINKS = {
 };
 const SCOPED_REPLACEMENTS = {
   'index.html': [
-    { selector: '.nl-popup__close', attr: 'aria-label', texts: { 'Close': { ar: 'إغلاق' } } },
+    { selector: '.nl-popup__close', attr: 'aria-label', texts: { 'Close': { ar: 'إغلاق', it: 'Chiudi' } } },
   ],
   'team.html': [
-    { selector: '.member-modal__close', attr: 'aria-label', texts: { 'Close': { ar: 'إغلاق' } } },
+    { selector: '.member-modal__close', attr: 'aria-label', texts: { 'Close': { ar: 'إغلاق', it: 'Chiudi' } } },
     { selector: '.founder-card__name', texts: { 'Joe Jajati': { ar: 'جو جاجاتي' } } },
     {
       selector: '.team-member__location',
       texts: {
         'New York, USA': { ar: 'نيويورك، الولايات المتحدة' },
         'USA': { ar: 'الولايات المتحدة' },
-        'Syria': { ar: 'سوريا' },
-        'USA / Syria': { ar: 'الولايات المتحدة / سوريا' },
-        'South America': { ar: 'أمريكا الجنوبية' },
+        'Syria': { ar: 'سوريا', it: 'Siria' },
+        'USA / Syria': { ar: 'الولايات المتحدة / سوريا', it: 'USA / Siria' },
+        'South America': { ar: 'أمريكا الجنوبية', it: 'Sud America' },
       },
     },
   ],

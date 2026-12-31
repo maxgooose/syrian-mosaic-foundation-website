@@ -99,6 +99,7 @@
   },
   "it": {
     "pageTitle": "Registrazione viaggio | Fondazione Mosaico Siriano",
+    "ogTitle": "Registrazione viaggio | Fondazione Mosaico Siriano",
     "syrianFlagAlt": "Bandiera siriana",
     "registerInterest": "Registra il tuo interesse",
     "chooseType": "Scegli il tipo di visita che descrive meglio il tuo scopo.",
@@ -110,6 +111,17 @@
     "delegation": "Delegazione",
     "delegationDesc": "Per leader aziendali, diplomatici, giornalisti, ricercatori e visite organizzative ufficiali.",
     "registerDelegation": "Registrati come delegazione",
+    "hotelsLabel": "Alloggi",
+    "hotelsHeading": "Dove soggiornare",
+    "partnerHotels": "Hotel partner",
+    "localStays": "Soggiorni locali",
+    "discoverNawartu": "Scopri Nawartu",
+    "nawartuDesc": "Cerchi un'esperienza locale? Nawartu è la principale piattaforma del Levante per i soggiorni locali. Sfoglia chalet, ville e appartamenti privati a Damasco, Aleppo, sulla costa e altrove.",
+    "nawartuCta": "Scopri i soggiorni su Nawartu",
+    "altHeroLandscape": "Paesaggio del patrimonio siriano",
+    "altCulturalTourism": "Turismo culturale in Siria",
+    "altDelegationVisit": "Visita di una delegazione ufficiale",
+    "altNawartu": "Logo di Nawartu su una foto di interni",
     "pageDescription": "Iscriviti a un viaggio culturale in Siria con la Fondazione Mosaico Siriano: itinerari guidati tra Damasco, Aleppo, Palmira e oltre."
   },
   "nl": {
