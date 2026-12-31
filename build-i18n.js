@@ -426,6 +426,30 @@ const HTML_REPLACEMENTS = {
   },
 };
 
+/**
+ * Replace `en` with `to` in `text`, whole words only. A plain substring replace also rewrote
+ * the inside of longer words: "Syria" inside "Syrian", "Back" inside "Background", and a
+ * finished translation was translated again on the next pass ("Israele" -> "Israelee").
+ * A match is skipped when a letter or digit touches it on a side where the English string
+ * itself starts or ends with one, or when a possessive follows it ("Syria's").
+ */
+const wholeWordPatterns = new Map();
+function wholeWordPattern(en) {
+  let re = wholeWordPatterns.get(en);
+  if (!re) {
+    const escaped = en.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const before = /^[\p{L}\p{N}]/u.test(en) ? '(?<![\\p{L}\\p{N}])' : '';
+    const after = /[\p{L}\p{N}]$/u.test(en) ? '(?![\\p{L}\\p{N}]|[\'\u2019]\\p{L})' : '';
+    re = new RegExp(before + escaped + after, 'gu');
+    wholeWordPatterns.set(en, re);
+  }
+  return re;
+}
+function replaceWhole(text, en, to) {
+  if (!en || !text.includes(en)) return text;
+  return text.replace(wholeWordPattern(en), () => to);
+}
+
 /** Apply page-specific translations using a text replacement map */
 function translatePage($, lang, pageName) {
   const pageKey = pageName.replace('.html', '');
@@ -481,7 +505,7 @@ function translatePage($, lang, pageName) {
         // Try exact match first
         for (const en of sortedEnglish) {
           if (text.includes(en)) {
-            text = text.split(en).join(replacements[en]);
+            text = replaceWhole(text, en, replacements[en]);
           }
         }
         // Try normalized match (handles Unicode spaces)
@@ -489,7 +513,7 @@ function translatePage($, lang, pageName) {
         for (const normEn of sortedNormalized) {
           if (normalized.includes(normEn)) {
             // Replace in the normalized text and apply back
-            normalized = normalized.split(normEn).join(normalizedReplacements[normEn]);
+            normalized = replaceWhole(normalized, normEn, normalizedReplacements[normEn]);
           }
         }
         child.data = normalized;
@@ -508,7 +532,7 @@ function translatePage($, lang, pageName) {
     let titleText = title.text();
     for (const en of sortedEnglish) {
       if (titleText.includes(en)) {
-        titleText = titleText.split(en).join(replacements[en]);
+        titleText = replaceWhole(titleText, en, replacements[en]);
       }
     }
     title.text(titleText);
@@ -520,7 +544,7 @@ function translatePage($, lang, pageName) {
     let content = metaDesc.attr('content') || '';
     for (const en of sortedEnglish) {
       if (content.includes(en)) {
-        content = content.split(en).join(replacements[en]);
+        content = replaceWhole(content, en, replacements[en]);
       }
     }
     metaDesc.attr('content', content);
@@ -531,7 +555,7 @@ function translatePage($, lang, pageName) {
     let content = $(this).attr('content') || '';
     for (const en of sortedEnglish) {
       if (content.includes(en)) {
-        content = content.split(en).join(replacements[en]);
+        content = replaceWhole(content, en, replacements[en]);
       }
     }
     $(this).attr('content', content);
@@ -542,7 +566,7 @@ function translatePage($, lang, pageName) {
     let content = $(this).attr('content') || '';
     for (const en of sortedEnglish) {
       if (content.includes(en)) {
-        content = content.split(en).join(replacements[en]);
+        content = replaceWhole(content, en, replacements[en]);
       }
     }
     $(this).attr('content', content);
@@ -552,11 +576,11 @@ function translatePage($, lang, pageName) {
   $('[placeholder]').each(function () {
     let ph = $(this).attr('placeholder') || '';
     for (const en of sortedEnglish) {
-      if (ph.includes(en)) { ph = ph.split(en).join(replacements[en]); }
+      if (ph.includes(en)) { ph = replaceWhole(ph, en, replacements[en]); }
     }
     for (const normEn of sortedNormalized) {
       const normPh = normalizeSpaces(ph);
-      if (normPh.includes(normEn)) { ph = normalizeSpaces(ph).split(normEn).join(normalizedReplacements[normEn]); }
+      if (normPh.includes(normEn)) { ph = replaceWhole(normalizeSpaces(ph), normEn, normalizedReplacements[normEn]); }
     }
     $(this).attr('placeholder', ph);
   });
@@ -568,7 +592,7 @@ function translatePage($, lang, pageName) {
     if (name.startsWith('_') || name === 'formType' || name === 'registrationType') return;
     let val = $(this).attr('value') || '';
     for (const en of sortedEnglish) {
-      if (val.includes(en)) { val = val.split(en).join(replacements[en]); }
+      if (val.includes(en)) { val = replaceWhole(val, en, replacements[en]); }
     }
     $(this).attr('value', val);
   });
@@ -577,7 +601,7 @@ function translatePage($, lang, pageName) {
   $('[data-wait]').each(function () {
     let val = $(this).attr('data-wait') || '';
     for (const en of sortedEnglish) {
-      if (val.includes(en)) { val = val.split(en).join(replacements[en]); }
+      if (val.includes(en)) { val = replaceWhole(val, en, replacements[en]); }
     }
     $(this).attr('data-wait', val);
   });
@@ -587,7 +611,7 @@ function translatePage($, lang, pageName) {
     let alt = $(this).attr('alt') || '';
     if (!alt || alt.length < 3) return;
     for (const en of sortedEnglish) {
-      if (alt.includes(en)) { alt = alt.split(en).join(replacements[en]); }
+      if (alt.includes(en)) { alt = replaceWhole(alt, en, replacements[en]); }
     }
     $(this).attr('alt', alt);
   });
@@ -596,7 +620,7 @@ function translatePage($, lang, pageName) {
   $('select option').each(function () {
     let text = $(this).text();
     for (const en of sortedEnglish) {
-      if (text.includes(en)) { text = text.split(en).join(replacements[en]); }
+      if (text.includes(en)) { text = replaceWhole(text, en, replacements[en]); }
     }
     $(this).text(text);
   });
@@ -605,7 +629,7 @@ function translatePage($, lang, pageName) {
   $('[aria-label]').each(function () {
     let val = $(this).attr('aria-label') || '';
     for (const en of sortedEnglish) {
-      if (val.includes(en)) { val = val.split(en).join(replacements[en]); }
+      if (val.includes(en)) { val = replaceWhole(val, en, replacements[en]); }
     }
     $(this).attr('aria-label', val);
   });
@@ -614,7 +638,7 @@ function translatePage($, lang, pageName) {
   $('[data-name]').each(function () {
     let val = $(this).attr('data-name') || '';
     for (const en of sortedEnglish) {
-      if (val.includes(en)) { val = val.split(en).join(replacements[en]); }
+      if (val.includes(en)) { val = replaceWhole(val, en, replacements[en]); }
     }
     $(this).attr('data-name', val);
   });
@@ -624,7 +648,7 @@ function translatePage($, lang, pageName) {
     $(`[${attr}]`).each(function () {
       let val = $(this).attr(attr) || '';
       for (const en of sortedEnglish) {
-        if (val.includes(en)) { val = val.split(en).join(replacements[en]); }
+        if (val.includes(en)) { val = replaceWhole(val, en, replacements[en]); }
       }
       $(this).attr(attr, val);
     });
