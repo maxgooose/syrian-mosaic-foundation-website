@@ -494,12 +494,16 @@ function replaceWhole(text, en, to) {
  * English text and replaced; with `attr`, that attribute's value is. A language with no
  * translation keeps the English.
  */
+// Footer words outside Arabic are ones the site already shows in that language: those of the standard
+// footer (locales/common.json footer.* and nav.home) and, for "Contact", the heading of the contact panel
+// (Hebrew, Spanish) or the footer heading "Contatti" (Italian). A language is left out where its word
+// equals the English.
 const SIMPLE_FOOTER_LINKS = {
   selector: '.simple-footer__link',
   texts: {
-    'Home': { ar: 'الرئيسية' },
-    'Get Involved': { ar: 'شارك معنا' },
-    'Contact': { ar: 'تواصل' },
+    'Home': { ar: 'الرئيسية', he: 'דף הבית', es: 'Inicio' },
+    'Get Involved': { ar: 'شارك معنا', he: 'הצטרף אלינו', es: 'Participa', it: 'Partecipa', nl: 'Doe mee' },
+    'Contact': { ar: 'تواصل', he: 'צור קשר', es: 'Contáctanos', it: 'Contatti' },
   },
 };
 const SCOPED_REPLACEMENTS = {
@@ -524,11 +528,19 @@ const SCOPED_REPLACEMENTS = {
   'trip-registration.html': [
     {
       selector: '.treg-footer__nav-heading',
-      texts: { 'Explore': { ar: 'استكشف' }, 'Connect': { ar: 'تواصل' }, 'Follow': { ar: 'تابعنا' } },
+      texts: {
+        'Explore': { ar: 'استكشف', he: 'גלה', es: 'Explorar', it: 'Esplora', nl: 'Ontdek' },
+        'Connect': { ar: 'تواصل', he: 'התחבר', es: 'Conectar', it: 'Contatti', nl: 'Verbind' },
+        'Follow': { ar: 'تابعنا', he: 'עקוב', es: 'Síguenos', it: 'Seguici', nl: 'Volg ons' },
+      },
     },
     {
       selector: '.treg-footer__link',
-      texts: { 'Home': { ar: 'الرئيسية' }, 'Get Involved': { ar: 'شارك معنا' }, 'Email Us': { ar: 'راسلنا' } },
+      texts: {
+        'Home': { ar: 'الرئيسية', he: 'דף הבית', es: 'Inicio' },
+        'Get Involved': { ar: 'شارك معنا', he: 'הצטרף אלינו', es: 'Participa', it: 'Partecipa', nl: 'Doe mee' },
+        'Email Us': { ar: 'راسلنا', he: 'שלח דוא"ל', es: 'Escríbenos', it: 'Scrivici', nl: 'E-mail ons' },
+      },
     },
   ],
   'tourist-registration.html': [SIMPLE_FOOTER_LINKS],

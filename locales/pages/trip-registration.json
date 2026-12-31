@@ -80,6 +80,9 @@
     "delegation": "משלחת",
     "delegationDesc": "למנהיגי עסקים, דיפלומטים, עיתונאים, חוקרים וביקורים רשמיים של ארגונים.",
     "registerDelegation": "הרשמה כמשלחת",
+    "footerTagline": "מחברים את העולם למורשת יוצאת הדופן של סוריה באמצעות דיפלומטיה תרבותית ותיירות אחראית.",
+    "footerCopyright": "© 2026 קרן המוזאיק הסורית. כל הזכויות שמורות.",
+    "footerLocation": "דמשק, סוריה וברוקלין, ניו יורק",
     "pageDescription": "הירשמו לטיול תרבות בסוריה עם קרן המוזאיק הסורי — מסעות מודרכים בדמשק, חלב, תדמור ומעבר להם."
   },
   "es": {
@@ -95,6 +98,9 @@
     "delegation": "Delegación",
     "delegationDesc": "Para líderes empresariales, diplomáticos, periodistas, investigadores y visitas organizacionales oficiales.",
     "registerDelegation": "Registrarse como Delegación",
+    "footerTagline": "Conectando al mundo con el extraordinario patrimonio de Siria a través de la diplomacia cultural y el turismo responsable.",
+    "footerCopyright": "© 2026 Fundación Mosaico Sirio. Todos los derechos reservados.",
+    "footerLocation": "Damasco, Siria y Brooklyn, Nueva York",
     "pageDescription": "Inscríbete en un viaje cultural a Siria con la Fundación Mosaico Sirio: recorridos guiados por Damasco, Alepo, Palmira y más allá."
   },
   "it": {
@@ -122,6 +128,9 @@
     "altCulturalTourism": "Turismo culturale in Siria",
     "altDelegationVisit": "Visita di una delegazione ufficiale",
     "altNawartu": "Logo di Nawartu su una foto di interni",
+    "footerTagline": "Collegare il mondo allo straordinario patrimonio della Siria attraverso la diplomazia culturale e il turismo responsabile.",
+    "footerCopyright": "© 2026 Fondazione Mosaico Siriano. Tutti i diritti riservati.",
+    "footerLocation": "Damasco, Siria e Brooklyn, New York",
     "pageDescription": "Iscriviti a un viaggio culturale in Siria con la Fondazione Mosaico Siriano: itinerari guidati tra Damasco, Aleppo, Palmira e oltre."
   },
   "nl": {
@@ -137,6 +146,9 @@
     "delegation": "Delegatie",
     "delegationDesc": "Voor bedrijfsleiders, diplomaten, journalisten, onderzoekers en officiële organisatiebezoeken.",
     "registerDelegation": "Registreer als Delegatie",
+    "footerTagline": "De wereld verbinden met het buitengewone erfgoed van Syrië door culturele diplomatie en verantwoord toerisme.",
+    "footerCopyright": "© 2026 Syrian Mosaic Foundation. Alle rechten voorbehouden.",
+    "footerLocation": "Damascus, Syrië en Brooklyn, New York",
     "pageDescription": "Schrijf je in voor een culturele reis naar Syrië met de Syrian Mosaic Foundation — begeleide reizen door Damascus, Aleppo, Palmyra en verder."
   }
 }
